@@ -76,12 +76,12 @@
     ]
   },
   "es": {
-    "title": "Calificación",
-    "subtitle": "Mi viaje personal",
+    "title": "Trayectoria",
+    "subtitle": "Mi recorrido personal",
     "tabs": [
       {
         "icon": "mainIcon1",
-        "title": "Educación",
+        "title": "Formación",
         "targetData": "education"
       },
       {
@@ -100,7 +100,7 @@
       },
       {
         "id": 2,
-        "title": "Desarrollo básico de sitios web",
+        "title": "Desarrollo web básico",
         "subtitle": "Udemy",
         "rangeYears": "2017 - 2019",
         "order": 2
@@ -114,9 +114,9 @@
       },
       {
         "id": 4,
-        "title": "Cloud and DevOps Skills",
+        "title": "Competencias de Cloud y DevOps",
         "subtitle": "Udemy",
-        "rangeYears": "2021 - Present",
+        "rangeYears": "2021 - Presente",
         "order": 4
       }
     ],
@@ -137,7 +137,7 @@
       },
       {
         "id": 3,
-        "title": "Desarrollador de Software",
+        "title": "Desarrollador de software",
         "subtitle": "Trueblue",
         "rangeYears": "09/2020 - 03/2022",
         "order": 3
@@ -146,18 +146,18 @@
         "id": 4,
         "title": "Cloud Engineer",
         "subtitle": "Claranet",
-        "rangeYears": "01/2023 - Present",
+        "rangeYears": "01/2023 - Presente",
         "order": 4
       }
     ]
   },
   "it": {
     "title": "Esperienze",
-    "subtitle": "Il mio viaggio personale",
+    "subtitle": "Il mio percorso personale",
     "tabs": [
       {
         "icon": "mainIcon1",
-        "title": "Educazione",
+        "title": "Formazione",
         "targetData": "education"
       },
       {
@@ -213,7 +213,7 @@
       },
       {
         "id": 3,
-        "title": "Sviluppatore di Software",
+        "title": "Sviluppatore software",
         "subtitle": "Trueblue",
         "rangeYears": "09/2020 - 03/2022",
         "order": 3

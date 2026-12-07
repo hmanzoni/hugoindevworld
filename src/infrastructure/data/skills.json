@@ -6,7 +6,7 @@
       {
         "title": "Frontend",
         "code": "FE",
-        "icon": "UilWebGrid", 
+        "icon": "UilWebGrid",
         "iconClass": "skills__icon",
         "isOpen": true,
         "year": 2018,
@@ -16,7 +16,7 @@
       {
         "title": "Backend and DB",
         "code": "BE",
-        "icon": "UilServer", 
+        "icon": "UilServer",
         "iconClass": "skills__icon",
         "isOpen": false,
         "year": 2020,
@@ -26,7 +26,7 @@
       {
         "title": "Cloud and DevOps",
         "code": "DO",
-        "icon": "UilCloudDatabaseTree", 
+        "icon": "UilCloudDatabaseTree",
         "iconClass": "skills__icon",
         "isOpen": false,
         "year": 2021,
@@ -42,7 +42,7 @@
       {
         "title": "Frontend",
         "code": "FE",
-        "icon": "UilWebGrid", 
+        "icon": "UilWebGrid",
         "iconClass": "skills__icon",
         "isOpen": true,
         "year": 2018,
@@ -50,9 +50,9 @@
         "cardsSkills": []
       },
       {
-        "title": "Backend and DB",
+        "title": "Backend y DB",
         "code": "BE",
-        "icon": "UilServer", 
+        "icon": "UilServer",
         "iconClass": "skills__icon",
         "isOpen": false,
         "year": 2020,
@@ -60,9 +60,9 @@
         "cardsSkills": []
       },
       {
-        "title": "Cloud and DevOps",
+        "title": "Cloud y DevOps",
         "code": "DO",
-        "icon": "UilCloudDatabaseTree", 
+        "icon": "UilCloudDatabaseTree",
         "iconClass": "skills__icon",
         "isOpen": false,
         "year": 2021,
@@ -78,7 +78,7 @@
       {
         "title": "Frontend",
         "code": "FE",
-        "icon": "UilWebGrid", 
+        "icon": "UilWebGrid",
         "iconClass": "skills__icon",
         "isOpen": true,
         "year": 2018,
@@ -86,9 +86,9 @@
         "cardsSkills": []
       },
       {
-        "title": "Backend and DB",
+        "title": "Backend e DB",
         "code": "BE",
-        "icon": "UilServer", 
+        "icon": "UilServer",
         "iconClass": "skills__icon",
         "isOpen": false,
         "year": 2020,
@@ -96,9 +96,9 @@
         "cardsSkills": []
       },
       {
-        "title": "Cloud and DevOps",
+        "title": "Cloud e DevOps",
         "code": "DO",
-        "icon": "UilCloudDatabaseTree", 
+        "icon": "UilCloudDatabaseTree",
         "iconClass": "skills__icon",
         "isOpen": false,
         "year": 2021,
