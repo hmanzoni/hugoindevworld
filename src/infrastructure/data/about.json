@@ -1,16 +1,16 @@
 {
   "en": {
     "title": "About me",
-    "subtitle": "How I start in IT world",
+    "subtitle": "How I started in the IT world",
     "downloadAltIcon": "UilDownloadAlt",
     "downloadText": "Download CV",
     "showDownloadCV": false,
     "fileNameCV": "HugoManzoni_CV",
     "description": [
-      "I have been an IT and software enthusiast since 2015.", 
-      "My main goal as a professional is to always improve my knowledge of new technologies and programming languages. One of the things I like most about programming is discovering weaknesses and strengths, in order to use it as best as possible.", 
-      "I am a self-motivated, enthusiastic and resilient person and I have the ability to learn fast and to quickly adapt to any changes.", 
-      "I can define myself as very sociable and curious. I love to experience new cultures from all over the world.", 
+      "I have been an IT and software enthusiast since 2015.",
+      "My main goal as a professional is to always improve my knowledge of new technologies and programming languages. One of the things I like most about programming is discovering weaknesses and strengths, in order to use it as best as possible.",
+      "I am a self-motivated, enthusiastic and resilient person and I have the ability to learn fast and to quickly adapt to any changes.",
+      "I can define myself as very sociable and curious. I love to experience new cultures from all over the world.",
       "I hold a Master's degree in Biochemistry, but in 2015 I started learning programming and realized it is one of my greatest passions in life. I am now a web developer always looking for new challenges."
     ],
     "aboutCardsInfo": [
@@ -21,20 +21,21 @@
   },
   "es": {
     "title": "Acerca de mí",
-    "subtitle": "Como comencé en el mundo IT",
+    "subtitle": "Cómo comencé en el mundo IT",
     "downloadAltIcon": "UilDownloadAlt",
     "downloadText": "Descarga CV",
     "showDownloadCV": false,
     "fileNameCV": "HugoManzoni_CV",
     "description": [
-      "He sido un entusiasta de la programación desde 2015.", 
-      "Como profesional, mi objetivo principal es aumentar mis conocimientos en este campo, aprendiendo nuevas tecnologías y lenguajes de programación. En particular, me gusta descubrir sus debilidades y fortalezas para hacer un mejor uso de ellos.", 
-      "Soy una persona motivada, apasionada y resiliente. Tengo la capacidad de aprender rápido y adaptarme a cualquier cambio rápidamente. Además, soy muy sociable y me encanta aprender de otras culturas.", 
-      "Soy licenciado en bioquímica y trabajé en este campo durante algunos años. Sin embargo, en 2015 comencé a aprender sobre IT y finalmente perseguí mi sueño de hacer de la programación mi trabajo."
+      "He sido un entusiasta de la informática y el software desde 2015.",
+      "Como profesional, mi objetivo principal es aumentar mis conocimientos en este campo, aprendiendo nuevas tecnologías y lenguajes de programación. En particular, me gusta descubrir sus debilidades y fortalezas para hacer un mejor uso de ellos.",
+      "Soy una persona motivada, apasionada y resiliente, con la capacidad de aprender rápido y de adaptarme con rapidez a cualquier cambio.",
+      "Me defino como una persona muy sociable y curiosa. Me encanta conocer nuevas culturas de todo el mundo.",
+      "Soy licenciado en bioquímica, pero en 2015 comencé a aprender programación y descubrí que es una de mis grandes pasiones. Hoy soy desarrollador web y siempre estoy en busca de nuevos desafíos."
     ],
     "aboutCardsInfo": [
       { "id": "1", "year": 2018, "title": "$year", "name": "Años", "desc": "experiencia" },
-      { "id": "2", "title": "20", "name": "Proyectos", "desc": "completos" },
+      { "id": "2", "title": "20", "name": "Proyectos", "desc": "completados" },
       { "id": "3", "title": "05", "name": "Compañías", "desc": "para las que trabajé" }
     ]
   },
@@ -46,10 +47,11 @@
     "showDownloadCV": false,
     "fileNameCV": "HugoManzoni_CV",
     "description": [
-      "La programmazione è una delle mie grandi passioni dal 2015.", 
-      "Come professionista il mio obiettivo principale è aumentare le mie conoscenze in questo ambito, imparando nuove tecnologie e linguaggi di programmazione.", 
-      "Sono una persona motivata, appassionata e resiliente. Ho la capacità di imparare e di adattarmi velocemente a qualsiasi cambiamento. Sono molto socievole e amo entrare in contatto con altre culture e realtà.", 
-      "Ho una laurea in biochimica e ho lavorato in questo ambito per alcuni anni. Nel 2015 ho iniziato a conoscere il mondo IT e ho deciso di seguire il mio sogno di fare della programmazione il mio lavoro."
+      "Sono un appassionato di informatica e software dal 2015.",
+      "Come professionista il mio obiettivo principale è aumentare le mie conoscenze in questo ambito, imparando nuove tecnologie e linguaggi di programmazione. In particolare, mi piace scoprirne i punti di forza e di debolezza per sfruttarli al meglio.",
+      "Sono una persona motivata, appassionata e resiliente, con la capacità di imparare in fretta e di adattarmi velocemente a qualsiasi cambiamento.",
+      "Mi definisco una persona molto socievole e curiosa. Amo entrare in contatto con culture e realtà di tutto il mondo.",
+      "Ho una laurea in biochimica, ma nel 2015 ho iniziato a studiare programmazione e ho capito che è una delle mie più grandi passioni. Oggi sono uno sviluppatore web sempre alla ricerca di nuove sfide."
     ],
     "aboutCardsInfo": [
       { "id": "1", "year": 2018, "title": "$year", "name": "Anni", "desc": "esperienza" },

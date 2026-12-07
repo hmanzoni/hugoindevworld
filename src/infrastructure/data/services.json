@@ -12,10 +12,10 @@
         "code": "FE",
         "isOpen": false,
         "textsList": [
-          "Integrate functions for new business requirements.",
-          "Make visual changes to renew a software/site.",
+          "Integrate new features to meet new business requirements.",
+          "Make visual changes to refresh a software product or website.",
           "Improve and optimize existing code.",
-          "Debug and resolve bugs."
+          "Debug and fix bugs."
         ]
       },
       {
@@ -26,27 +26,27 @@
         "code": "BE",
         "isOpen": false,
         "textsList": [
-          "Integrate a API services for consulting data in DB.",
-          "Integrate new data structure.",
+          "Integrate API services to query data in a database.",
+          "Integrate new data structures.",
           "Integrate services to send emails.",
-          "Control and update package versions."
+          "Review and update package versions."
         ]
       },
       {
         "title": "Cloud-DevOps",
         "iconName": "UilCloudDatabaseTree",
         "iconClass":"services__icon",
-        "subtitle": "Cloud, develop and operations",
+        "subtitle": "Cloud, development and operations",
         "code": "DO",
         "isOpen": false,
         "textsList": [
-          "Best practices on AWS, migration and monitoring services.",
-          "Integrate server in Firebase.",
+          "Best practices on AWS, service migration and monitoring.",
+          "Integrate backend services with Firebase.",
           "Integrate Docker and Kubernetes.",
-          "Improve deployment process.",
-          "Integrate GIT (version controller) in your code.",
-          "Create custom process with Bash.",
-          "Setup Services SMTP, alias DNS and renew SSL Certificates."
+          "Improve the deployment process.",
+          "Integrate Git (version control) into your code.",
+          "Create custom processes with Bash.",
+          "Set up SMTP services and DNS aliases, and renew SSL certificates."
         ]
       }
     ]
@@ -65,9 +65,9 @@
         "isOpen": false,
         "textsList": [
           "Integración de funciones para satisfacer nuevos requerimientos.",
-          "Hacer cambios visuales para renovar un software o web.",
-          "Mejorar y optimizar código existente.",
-          "Debug y resolución de bugs."
+          "Cambios visuales para renovar un software o una web.",
+          "Mejora y optimización del código existente.",
+          "Depuración y resolución de bugs."
         ]
       },
       {
@@ -78,10 +78,10 @@
         "code": "BE",
         "isOpen": false,
         "textsList": [
-          "Integración servicios API para consultas a DB.",
-          "Integración nuevas estructuras de datos.",
-          "Integración de servicios para envío de emails.",
-          "Controlar y actualizar paquetes de versiones."
+          "Integración de servicios API para consultas a la base de datos.",
+          "Integración de nuevas estructuras de datos.",
+          "Integración de servicios para el envío de emails.",
+          "Control y actualización de las versiones de los paquetes."
         ]
       },
       {
@@ -92,13 +92,13 @@
         "code": "DO",
         "isOpen": false,
         "textsList": [
-          "Best practices en AWS, migración y monitorización de servicios.",
+          "Buenas prácticas en AWS, migración y monitorización de servicios.",
           "Integración con Firebase.",
           "Integración con Docker y Kubernetes.",
           "Optimización del proceso de deployment.",
-          "Integración de GIT (control de versiones) en tu código.",
-          "Creación de procesos customizados con Bash.",
-          "Configuración de cuentas SMTP, alias DNS y renovación de Certificados SSL."
+          "Integración de Git (control de versiones) en tu código.",
+          "Creación de procesos personalizados con Bash.",
+          "Configuración de cuentas SMTP, alias DNS y renovación de certificados SSL."
         ]
       }
     ]
@@ -117,8 +117,8 @@
         "isOpen": false,
         "textsList": [
           "Integrazione di nuove funzioni per soddisfare i requisiti di business.",
-          "Modifiche visive per rinnovare un software/sito.",
-          "Miglioramento e ottimizzazione del codice.",
+          "Modifiche visive per rinnovare un software o un sito.",
+          "Miglioramento e ottimizzazione del codice esistente.",
           "Debug e risoluzione di bug."
         ]
       },
@@ -130,10 +130,10 @@
         "code": "BE",
         "isOpen": false,
         "textsList": [
-          "Integrare un servizio API per la consultazione di dati in un DB.",
+          "Integrazione di servizi API per la consultazione dei dati nel database.",
           "Integrazione di nuove strutture di dati.",
           "Integrazione di un servizio per l'invio di email.",
-          "Controllo e aggiornamento dei pacchetti di versioni."
+          "Controllo e aggiornamento delle versioni dei pacchetti."
         ]
       },
       {
@@ -144,13 +144,13 @@
         "code": "DO",
         "isOpen": false,
         "textsList": [
-          "Best practice in AWS, migrazione e monitoraggio dei servizi.",
+          "Buone pratiche su AWS, migrazione e monitoraggio dei servizi.",
           "Integrazione con Firebase.",
           "Integrazione con Docker e Kubernetes.",
           "Ottimizzazione del processo di deployment.",
-          "Integrazione di GIT (controllo di versione) nel tuo codice.",
+          "Integrazione di Git (controllo di versione) nel tuo codice.",
           "Creazione di processi personalizzati con Bash.",
-          "Configurazione di servizi SMTP, alias DNS e rinnovo di Certificati SSL."
+          "Configurazione di servizi SMTP, alias DNS e rinnovo di certificati SSL."
         ]
       }
     ]
